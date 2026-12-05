@@ -1,6 +1,96 @@
 {
-  "atualizado": "2026-12-04T18:47:20+00:00",
+  "atualizado": "2026-12-05T18:39:17+00:00",
   "itens": [
+    {
+      "titulo": "Como usar o celular Android ou iPhone como webcam no PC",
+      "link": "https://tecnoblog.net/responde/como-usar-o-celular-como-webcam-no-computador/",
+      "fonte": "Tecnoblog",
+      "data": "2026-12-04"
+    },
+    {
+      "titulo": "5 truques para receber menos ligações de golpistas e SMS suspeitos",
+      "link": "https://canaltech.com.br/telecom/5-truques-para-receber-menos-ligacoes-de-golpistas-e-sms-suspeitos/",
+      "fonte": "Canaltech",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "GTA VI, Spider-Man 2 e mais: selecionamos os melhores jogos PS5 em promoção agora",
+      "link": "https://olhardigital.com.br/2026/12/05/reviews/gta-vi-spider-man-2-e-mais-selecionamos-os-melhores-jogos-ps5-em-promocao-agora-2/",
+      "fonte": "Olhar Digital",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Galaxy Fit 3 custa menos de R$ 180 na Amazon e chega antes do Natal",
+      "link": "https://tecnoblog.net/achados/galaxy-fit-3-custa-menos-de-r-180-na-amazon-e-chega-antes-do-natal/",
+      "fonte": "Tecnoblog",
+      "data": "2026-12-04"
+    },
+    {
+      "titulo": "5 dicas para economizar bateria do DualSense no PS5 ajustando vibração, gatilhos e luzes",
+      "link": "https://canaltech.com.br/games/dicas-economizar-bateria-dualsense-ps5/",
+      "fonte": "Canaltech",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Investidor da Anthropic alerta que IA pode extinguir a humanidade",
+      "link": "https://olhardigital.com.br/2026/12/05/pro/investidor-da-anthropic-alerta-que-ia-pode-extinguir-a-humanidade/",
+      "fonte": "Olhar Digital",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Galaxy S26 Plus cai para menos da metade do preço antes do Natal no Magalu",
+      "link": "https://tecnoblog.net/achados/galaxy-s26-plus-cai-para-menos-da-metade-do-preco-antes-do-natal-no-magalu/",
+      "fonte": "Tecnoblog",
+      "data": "2026-12-04"
+    },
+    {
+      "titulo": "O que assistir antes de Vingadores: Doutor Destino?",
+      "link": "https://canaltech.com.br/entretenimento/o-que-assistir-antes-de-vingadores-doutor-destino/",
+      "fonte": "Canaltech",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Hora de equipar sua mesa: os melhores tablets em promoção na Amazon",
+      "link": "https://olhardigital.com.br/2026/12/05/reviews/hora-de-equipar-sua-mesa-os-melhores-tablets-em-promocao-na-amazon/",
+      "fonte": "Olhar Digital",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "PL prevê 3 anos de cadeia para quem fizer ligações indesejadas",
+      "link": "https://tecnoblog.net/noticias/pl-preve-3-anos-de-cadeia-para-quem-fizer-ligacoes-indesejadas/",
+      "fonte": "Tecnoblog",
+      "data": "2026-12-04"
+    },
+    {
+      "titulo": "Seu prédio proíbe ar-condicionado? Veja opções sem mudar a fachada",
+      "link": "https://canaltech.com.br/eletro/seu-predio-proibe-ar-condicionado-veja-opcoes-sem-mudar-a-fachada/",
+      "fonte": "Canaltech",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Som portátil sem complicação: as melhores caixas Bluetooth em oferta agora",
+      "link": "https://olhardigital.com.br/2026/12/05/reviews/som-portatil-sem-complicacao-as-melhores-caixas-bluetooth-em-oferta-agora/",
+      "fonte": "Olhar Digital",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "iPhone Duo enfrenta falta de telas e peças para reparo",
+      "link": "https://tecnoblog.net/noticias/iphone-duo-enfrenta-falta-de-telas-e-pecas-para-reparo/",
+      "fonte": "Tecnoblog",
+      "data": "2026-12-04"
+    },
+    {
+      "titulo": "Motorola Qira AI vs Moto AI: o que muda com a nova IA dos celulares",
+      "link": "https://canaltech.com.br/apps/motorola-qira-ai-vs-moto-ai-o-que-muda-ia-celular/",
+      "fonte": "Canaltech",
+      "data": "2026-12-05"
+    },
+    {
+      "titulo": "Hora de trocar o cabo: fones Bluetooth em promoção na Amazon",
+      "link": "https://olhardigital.com.br/2026/12/05/reviews/hora-de-trocar-o-cabo-fones-bluetooth-em-promocao-na-amazon/",
+      "fonte": "Olhar Digital",
+      "data": "2026-12-05"
+    },
     {
       "titulo": "Samsung homologa baterias do Galaxy S27 no Brasil",
       "link": "https://tecnoblog.net/noticias/samsung-homologa-duas-baterias-para-o-galaxy-s27-no-brasil/",
@@ -8,106 +98,16 @@
       "data": "2026-12-04"
     },
     {
-      "titulo": "Filmagens de Vingadores: Guerras Secretas começam sob sigilo absoluto antes de Doomsday",
-      "link": "https://canaltech.com.br/entretenimento/filmagens-de-vingadores-guerras-secretas-comecam-sob-sigilo-absoluto-antes-de-doomsday/",
+      "titulo": "Sedan japonês fica \"no precinho\" e é opção ao Cronos 0km",
+      "link": "https://canaltech.com.br/carros/sedan-japones-fica-no-precinho-e-e-opcao-ao-cronos-0km/",
       "fonte": "Canaltech",
-      "data": "2026-12-04"
+      "data": "2026-12-05"
     },
     {
-      "titulo": "Smartwatches em promoção: confira as melhores opções para comprar agora",
-      "link": "https://olhardigital.com.br/2026/12/04/reviews/smartwatches-em-promocao-confira-as-melhores-opcoes-para-comprar-agora/",
+      "titulo": "Sua memória RAM está travando tudo? Veja opções DDR5 em promoção na Amazon",
+      "link": "https://olhardigital.com.br/2026/12/05/reviews/sua-memoria-ram-esta-travando-tudo-veja-opcoes-ddr5-em-promocao-na-amazon-3/",
       "fonte": "Olhar Digital",
-      "data": "2026-12-04"
-    },
-    {
-      "titulo": "Sony vai vender PlayStation 5 recondicionado nos EUA",
-      "link": "https://tecnoblog.net/noticias/sony-vai-vender-playstation-5-recondicionado-nos-eua/",
-      "fonte": "Tecnoblog",
-      "data": "2026-12-04"
-    },
-    {
-      "titulo": "Intel vai revelar toda a linha de CPUs Core Ultra 4 na CES 2027; veja o que esperar",
-      "link": "https://canaltech.com.br/hardware/intel-vai-revelar-toda-a-linha-de-cpus-core-ultra-4-na-ces-2027-veja-o-que-esperar/",
-      "fonte": "Canaltech",
-      "data": "2026-12-04"
-    },
-    {
-      "titulo": "Sonda da NASA passou pela Terra e ganhou impulso rumo a Júpiter",
-      "link": "https://olhardigital.com.br/2026/12/04/ciencia-e-espaco/sonda-da-nasa-passou-pela-terra-e-ganhou-impulso-rumo-a-jupiter/",
-      "fonte": "Olhar Digital",
-      "data": "2026-12-04"
-    },
-    {
-      "titulo": "Lembra das conexões FireWire? Elas estão sendo “largadas” pelo Windows",
-      "link": "https://tecnoblog.net/noticias/lembra-das-conexoes-firewire-elas-estao-sendo-largadas-pelo-windows/",
-      "fonte": "Tecnoblog",
-      "data": "2026-12-04"
-    },
-    {
-      "titulo": "Rival da BYD confirma fábrica no Brasil e parceria com outra marca",
-      "link": "https://canaltech.com.br/carros/rival-da-byd-confirma-fabrica-no-brasil-e-parceria-com-outra-marca/",
-      "fonte": "Canaltech",
-      "data": "2026-12-04"
-    },
-    {
-      "titulo": "Resident Evil, Halo e mais: selecionamos ótimos jogos de Xbox em promoção na Amazon",
-      "link": "https://olhardigital.com.br/2026/12/04/reviews/resident-evil-halo-e-mais-selecionamos-otimos-jogos-de-xbox-em-promocao-na-amazon/",
-      "fonte": "Olhar Digital",
-      "data": "2026-12-04"
-    },
-    {
-      "titulo": "Mercado Livre nega vazamento massivo de dados de clientes",
-      "link": "https://tecnoblog.net/noticias/mercado-livre-nega-vazamento-massivo-de-dados-de-clientes/",
-      "fonte": "Tecnoblog",
-      "data": "2026-12-04"
-    },
-    {
-      "titulo": "Justin Bieber cria marca de áudio e aposta na volta dos fones com fio",
-      "link": "https://canaltech.com.br/fone-de-ouvido/justin-bieber-cria-marca-de-audio-e-aposta-na-volta-dos-fones-com-fio/",
-      "fonte": "Canaltech",
-      "data": "2026-12-04"
-    },
-    {
-      "titulo": "Marvel’s Iron Man ganha primeiro trailer e confirma lançamento para 2027",
-      "link": "https://olhardigital.com.br/2026/12/04/games-e-consoles/marvels-iron-man-primeiro-trailer-lancamento-2027/",
-      "fonte": "Olhar Digital",
-      "data": "2026-12-04"
-    },
-    {
-      "titulo": "Lenovo IdeaPad Slim 3i com 16 GB RAM fica 28% mais barato antes das férias",
-      "link": "https://tecnoblog.net/achados/lenovo-ideapad-slim-3i-com-16-gb-ram-fica-28-mais-barato-antes-das-ferias/",
-      "fonte": "Tecnoblog",
-      "data": "2026-12-04"
-    },
-    {
-      "titulo": "Vai trocar de notebook? 2027 deve ter preços até 30% mais altos",
-      "link": "https://canaltech.com.br/hardware/vai-trocar-de-notebook-2027-deve-ter-precos-ate-30-mais-altos/",
-      "fonte": "Canaltech",
-      "data": "2026-12-04"
-    },
-    {
-      "titulo": "WhatsApp começa a permitir grupos com pessoas de outros mensageiros",
-      "link": "https://olhardigital.com.br/2026/12/04/internet-e-redes-sociais/whatsapp-comeca-a-permitir-grupos-com-pessoas-de-outros-mensageiros/",
-      "fonte": "Olhar Digital",
-      "data": "2026-12-04"
-    },
-    {
-      "titulo": "Presente de Natal: Notebook Asus Vivobook 15 sai com preço de Black Friday",
-      "link": "https://tecnoblog.net/achados/presente-de-natal-notebook-asus-vivobook-15-sai-com-preco-de-black-friday/",
-      "fonte": "Tecnoblog",
-      "data": "2026-12-04"
-    },
-    {
-      "titulo": "Justiça libera lives do Discord no Brasil sob vigilância policial e multa milionária",
-      "link": "https://canaltech.com.br/mercado/justica-libera-lives-do-discord-no-brasil-sob-vigilancia-policial-e-multa-milionaria/",
-      "fonte": "Canaltech",
-      "data": "2026-12-04"
-    },
-    {
-      "titulo": "Spider-Man 2, GTA VI e mais: seleção de jogos PS5 em promoção na Amazon",
-      "link": "https://olhardigital.com.br/2026/12/04/reviews/spider-man-2-gta-vi-e-mais-selecao-de-jogos-ps5-em-promocao-na-amazon/",
-      "fonte": "Olhar Digital",
-      "data": "2026-12-04"
+      "data": "2026-12-05"
     }
   ]
 }
